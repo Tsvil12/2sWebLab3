@@ -1,4 +1,4 @@
-package com.example.springjpa.adapter.in.web
+package com.example.springjpa.adapter.in.web.dto
 
 import com.example.springjpa.adapter.in.web.dto.DishCreateRequest
 import com.example.springjpa.adapter.in.web.dto.DishResponse
