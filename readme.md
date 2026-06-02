@@ -16,7 +16,6 @@
 - CRUD для `/api/v1/users`
 - CRUD для `/api/v1/dishes`
 - GET `/api/v1/dishes?namePart=` с фильтром
-- Логика 200/201 (создать или вернуть существующего)
 
 ### Задание 3: Mock-репозитории
 - `UserMockRepository` (in-memory)
