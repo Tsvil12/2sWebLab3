@@ -1,10 +1,10 @@
-﻿package com.example.springjpa
+package com.example.springjpa
 
 import org.springframework.boot.autoconfigure.SpringBootApplication
 import org.springframework.boot.runApplication
 
 @SpringBootApplication
-class SpringJpaApplication
+open class SpringJpaApplication
 
 fun main(args: Array<String>) {
     runApplication<SpringJpaApplication>(*args)
